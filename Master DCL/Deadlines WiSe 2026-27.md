@@ -27,7 +27,7 @@ Stand: 08.12.2026
 
 ## Offene Fragen
 
-- [ ] Reflexionspapier Design Challenge: Abgabe am So 17.01. oder Di 19.01.2027? Nachfragen.
+- [ ] Reflexionspapier Design Challenge: Abgabe am So 17.01. oder Di 19.01.2027? Nachfragen. (Im PDF `end_Abgaben Design Challenge 2026.pdf` steht in der Übersichtstabelle 17.01., in Abschnitt E „bis 19.01.2027“.)
 - [ ] Forschungslabor 1: Abgabedatum Forschungsdossier steht noch in keiner Datei.
 - [ ] Design Challenge Gesamtbericht: klären, wer den Steckbrief schreibt, wer das Kapitel einschickt, wer den Fahrplan macht.
 
